@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="330" viewBox="0 0 1060 330" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+  <rect width="1060" height="330" rx="8" fill="#0d1117"/>
+  <path d="M48 0V330M96 0V330M144 0V330M916 0V330M964 0V330M1012 0V330M0 48H195M0 96H195M0 144H195M0 192H195M0 240H195M0 288H195M865 48H1060M865 96H1060M865 144H1060M865 192H1060M865 240H1060M865 288H1060" stroke="#161b26"/>
+  <g fill="#5b5fa8">
+    <circle cx="70" cy="70" r="2.5"/><circle cx="70" cy="258" r="2.5"/><circle cx="986" cy="70" r="2.5"/><circle cx="986" cy="258" r="2.5"/><circle cx="152" cy="235" r="2.5"/><circle cx="892" cy="94" r="2.5"/>
+  </g>
+  <text x="530" y="138" font-size="56" font-weight="700" fill="#f0f3fa">Sinchana T R</text>
+  <rect x="310" y="153" width="440" height="2" fill="#6c63d9"/>
+  <text x="530" y="190" font-size="18" letter-spacing="3" fill="#8b80f0">CYBER SECURITY &amp; AI DEVELOPER</text>
+  <text x="530" y="226" font-size="15" fill="#8b949e">B.Tech CSE (Cyber Security) · Python · Java · C++ · Bengaluru</text>
+  <g fill="#17153a" stroke="#5a50b8">
+    <rect x="160" y="248" width="126" height="30" rx="5"/><rect x="296" y="248" width="86" height="30" rx="5"/><rect x="392" y="248" width="96" height="30" rx="5"/><rect x="498" y="248" width="142" height="30" rx="5"/><rect x="650" y="248" width="70" height="30" rx="5"/><rect x="730" y="248" width="170" height="30" rx="5"/>
+  </g>
+  <g font-size="13" fill="#b8b0ff">
+    <text x="223" y="268">Cyber Security</text><text x="339" y="268">AI / ML</text><text x="440" y="268">Full-Stack</text><text x="569" y="268">Network Security</text><text x="685" y="268">Java</text><text x="815" y="268">Open to Internships</text>
+  </g>
+</svg>
